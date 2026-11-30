@@ -58,6 +58,10 @@ To stop uploading, turn off **Settings → World Runs → Upload my World Runs**
 - **Party** is played on one device and stays on it.
 - **Duel**: a Run File leaves your device only when you tap Share and choose where it goes (AirDrop, Messages, mail, Files). It carries the name you go by in the game, the Route, Suit, score, date and your flight. What happens to it then is up to you and the people you send it to.
 
+## Route downloads
+
+The Matterhorn's terrain is inside the app. Every other Route's terrain is downloaded from Apple when you tap its card: Apple hosts these downloads for the game (Background Assets) and serves them like the app itself, from the App Store or TestFlight. The download sends nothing about you or your game to us; Apple handles it under its own privacy policy. A downloaded Route stays on your device until you delete the app, and flies without the internet.
+
 ## What we don't do
 
 - no tracking, no advertising, no advertising identifier;
@@ -72,7 +76,7 @@ If you agreed in your device's settings to share analytics with app developers, 
 
 When you test a beta through **TestFlight**, Apple shows us what TestFlight shows developers: the feedback, screenshots and crash reports you choose to send, your device model and system version, and, depending on how you were invited, your name and email address. We use them only to make the game work better. TestFlight is Apple's service, under Apple's privacy policy.
 
-When the game sells something, payment goes through Apple; we receive no payment details, only whether you own it.
+The **Full Version** is an in-app purchase through Apple's App Store (shared with your family if you use Family Sharing). Apple handles the payment under its own privacy policy; we receive no payment details and nothing about you. The game asks Apple's App Store on your device whether you own it, and keeps that answer on your device.
 
 ## Legal basis (GDPR)
 
@@ -148,6 +152,10 @@ Um nichts mehr hochzuladen, schalte **Einstellungen → Weltflüge → Meine Wel
 - **Party** wird auf einem Gerät gespielt und bleibt dort.
 - **Duell**: Eine Flugdatei verlässt dein Gerät nur, wenn du auf Teilen tippst und wählst, wohin (AirDrop, Nachrichten, Mail, Dateien). Sie enthält den Namen, unter dem du im Spiel fliegst, Route, Anzug, Punkte, Datum und deinen Flug. Was danach damit geschieht, liegt bei dir und den Menschen, denen du sie schickst.
 
+## Routen-Downloads
+
+Das Gelände des Matterhorns ist in der App. Das Gelände jeder anderen Route wird von Apple geladen, wenn du auf ihre Karte tippst: Apple stellt diese Downloads für das Spiel bereit (Background Assets) und liefert sie wie die App selbst aus dem App Store oder über TestFlight. Der Download schickt uns nichts über dich oder dein Spiel; Apple verarbeitet ihn nach seiner eigenen Datenschutzrichtlinie. Eine geladene Route bleibt auf deinem Gerät, bis du die App löschst, und fliegt ohne Internet.
+
 ## Was wir nicht tun
 
 - kein Tracking, keine Werbung, keine Werbe-ID;
@@ -162,7 +170,7 @@ Wenn du in den Einstellungen deines Geräts zugestimmt hast, Analysedaten mit Ap
 
 Wenn du eine Beta über **TestFlight** testest, zeigt Apple uns, was TestFlight Entwicklern zeigt: das Feedback, die Bildschirmfotos und Absturzberichte, die du selbst sendest, dein Gerätemodell und deine Systemversion und, je nachdem, wie du eingeladen wurdest, deinen Namen und deine E-Mail-Adresse. Wir nutzen sie nur, um das Spiel besser zu machen. TestFlight ist ein Dienst von Apple, nach Apples Datenschutzrichtlinie.
 
-Wenn das Spiel etwas verkauft, läuft die Zahlung über Apple; wir bekommen keine Zahlungsdaten, nur die Information, ob du es besitzt.
+Die **Vollversion** ist ein In-App-Kauf über Apples App Store (mit deiner Familie geteilt, wenn du die Familienfreigabe nutzt). Apple wickelt die Zahlung nach seiner eigenen Datenschutzrichtlinie ab; wir bekommen keine Zahlungsdaten und nichts über dich. Das Spiel fragt auf deinem Gerät Apples App Store, ob du sie besitzt, und behält diese Antwort auf deinem Gerät.
 
 ## Rechtsgrundlage (DSGVO)
 
