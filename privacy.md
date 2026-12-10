@@ -7,11 +7,11 @@ permalink: /privacy/
 
 *[Deutsche Fassung weiter unten.](#de)*
 
-Effective 30 November 2026
+Effective 10 December 2026
 
 Wingsuit X is a wingsuit flying game for iPad, iPhone and Mac. It is made by one person, Rainer Frömming, who is responsible for the processing described here ("we", "us").
 
-**In short:** Wingsuit X has no accounts, no servers of its own, no advertising, no analytics and no tracking. Your game stays on your device. Only if you are signed in to Game Center do your best scores go to Apple's Game Center, and your best flights on a Route's World Leaderboard to the game's public database in Apple's iCloud, under your Game Center alias. You can turn the second off.
+**In short:** Wingsuit X has no accounts, no servers of its own, no advertising, no analytics and no tracking. Your game stays on your device, and in your own iCloud if you use iCloud, where only you can reach it. Only if you are signed in to Game Center do your best scores go to Apple's Game Center, and your best flights on a Route's World Leaderboard to the game's public database in Apple's iCloud, under your Game Center alias. You can turn the second off.
 
 ## What stays on your device
 
@@ -20,12 +20,19 @@ The game keeps on your device, and nowhere else:
 - your Records, Leaderboards and top tens, with the names you type for them, the score, date and Suit;
 - your Ghosts and Run Logs (the recorded flight of a Record);
 - your Medals, Route Goals, Stars and sector times;
+- your Logbook (how many jumps you flew, how far and how long, and the milestones you reached);
 - the names you recently typed, your settings, and which help cards you have seen;
 - the Run Files you received for a Duel and the World Runs you downloaded;
 - the Players you hid and the World Runs you reported (the last 200);
 - the Routes' terrain and the game's caches.
 
-We cannot see any of it. It is included in your device's backups like any app's data, and it is deleted when you delete the app. The motion sensors that steer the flyer are read on the device and never stored or sent.
+We cannot see any of it. It is included in your device's backups like any app's data. Your progress is also kept in your own iCloud (next section); everything else is deleted when you delete the app. The motion sensors that steer the flyer are read on the device and never stored or sent.
+
+## Your progress in your iCloud
+
+If your device is signed in to iCloud (and iCloud is on for Wingsuit X in your device's settings), the game keeps your progress in your **own private iCloud** too, so it survives deleting the app and is the same on every iPhone, iPad and Mac with your Apple Account: your Records with their Ghosts and Run Logs, your Leaderboards and top tens with the names typed on them, your Medals, Route Goals, Stars, sector times, Tour bests, your Logbook, the names you recently typed and which help cards you have seen. Your settings, Duels and downloaded World Runs stay on each device.
+
+This is the private database of Apple's iCloud (CloudKit): it counts against your iCloud storage, and only you can read it, not other Players and not us. If another Apple Account signs in on a device, the progress there is kept aside on that device and not uploaded. To stop it, turn off iCloud for Wingsuit X in your device's settings. To delete it, use **Settings → Reset Progress…** on the game's Title Screen: it wipes your progress on this device and on every device with your Apple Account, and your World Runs with it (your settings, purchases and Duels stay; Game Center keeps the scores already on its leaderboards). Your device's iCloud storage settings (Wingsuit X → Delete Data) delete the iCloud copy too.
 
 ## Game Center (optional)
 
@@ -48,7 +55,7 @@ Nothing else goes up: no names you typed, no messages, no device data. iCloud no
 
 Anyone who plays Wingsuit X can read World Runs; reading needs no account. A World Run stays until you fly a better one on that board, until we delete it at your request, or until we remove it after reports.
 
-To stop uploading, turn off **Settings → World Runs → Upload my World Runs**. To have World Runs you uploaded deleted, write to us (below).
+To stop uploading, turn off **Settings → World Runs → Upload my World Runs**. To delete World Runs you uploaded, use **Settings → Reset Progress…** (above), or write to us (below).
 
 **Report and Hide.** Every World Run can be reported ("Offensive name", "Suspicious Run"); the game also reports a World Run by itself when its flight does not replay to its score. A report is stored in the same database with the World Run it concerns, the reason, and the reporting Player's key (made as above). A World Run reported three times is hidden for everyone until we have looked at it. **Hide this Player** works only on your device.
 
@@ -101,11 +108,11 @@ When the game starts to process anything new, this page is updated first and its
 
 # Wingsuit X: Datenschutzerklärung {#de}
 
-Stand: 30. November 2026
+Stand: 10. Dezember 2026
 
 Wingsuit X ist ein Wingsuit-Flugspiel für iPad, iPhone und Mac. Es wird von einer Person entwickelt, Rainer Frömming, die für die hier beschriebene Verarbeitung verantwortlich ist („wir“, „uns“).
 
-**Kurz gesagt:** Wingsuit X hat keine Konten, keine eigenen Server, keine Werbung, keine Analyse und kein Tracking. Dein Spiel bleibt auf deinem Gerät. Nur wenn du bei Game Center angemeldet bist, gehen deine besten Punktzahlen an Apples Game Center und deine besten Flüge auf der Weltbestenliste einer Route in die öffentliche Datenbank des Spiels in Apples iCloud, unter deinem Game-Center-Alias. Das Zweite kannst du ausschalten.
+**Kurz gesagt:** Wingsuit X hat keine Konten, keine eigenen Server, keine Werbung, keine Analyse und kein Tracking. Dein Spiel bleibt auf deinem Gerät, und in deiner eigenen iCloud, wenn du iCloud nutzt, wo nur du es erreichst. Nur wenn du bei Game Center angemeldet bist, gehen deine besten Punktzahlen an Apples Game Center und deine besten Flüge auf der Weltbestenliste einer Route in die öffentliche Datenbank des Spiels in Apples iCloud, unter deinem Game-Center-Alias. Das Zweite kannst du ausschalten.
 
 ## Was auf deinem Gerät bleibt
 
@@ -114,12 +121,19 @@ Das Spiel speichert auf deinem Gerät, und nirgends sonst:
 - deine Rekorde, Bestenlisten und Top-Ten, mit den Namen, die du dafür eintippst, Punkten, Datum und Anzug;
 - deine Ghosts und Flugprotokolle (der aufgezeichnete Flug eines Rekords);
 - deine Medaillen, Routenziele, Sterne und Sektorzeiten;
+- dein Sprungbuch (wie viele Sprünge du geflogen bist, wie weit und wie lange, und die erreichten Meilensteine);
 - die zuletzt eingetippten Namen, deine Einstellungen und welche Hilfekarten du schon gesehen hast;
 - die Flugdateien, die du für ein Duell bekommen hast, und die Weltflüge, die du geladen hast;
 - die Spieler, die du ausgeblendet hast, und die Weltflüge, die du gemeldet hast (die letzten 200);
 - das Gelände der Routen und die Zwischenspeicher des Spiels.
 
-Wir können nichts davon sehen. Es ist wie die Daten jeder App in den Backups deines Geräts enthalten und wird gelöscht, wenn du die App löschst. Die Bewegungssensoren, mit denen du fliegst, werden auf dem Gerät gelesen und weder gespeichert noch gesendet.
+Wir können nichts davon sehen. Es ist wie die Daten jeder App in den Backups deines Geräts enthalten. Dein Fortschritt liegt außerdem in deiner eigenen iCloud (nächster Abschnitt); alles andere wird gelöscht, wenn du die App löschst. Die Bewegungssensoren, mit denen du fliegst, werden auf dem Gerät gelesen und weder gespeichert noch gesendet.
+
+## Dein Fortschritt in deiner iCloud
+
+Ist dein Gerät bei iCloud angemeldet (und iCloud in den Einstellungen deines Geräts für Wingsuit X eingeschaltet), speichert das Spiel deinen Fortschritt auch in deiner **eigenen privaten iCloud**, damit er das Löschen der App übersteht und auf jedem iPhone, iPad und Mac mit deinem Apple Account derselbe ist: deine Rekorde mit ihren Ghosts und Flugprotokollen, deine Bestenlisten und Top-Ten mit den dafür eingetippten Namen, deine Medaillen, Routenziele, Sterne, Sektorzeiten, Tour-Bestwerte, dein Sprungbuch, die zuletzt eingetippten Namen und welche Hilfekarten du schon gesehen hast. Deine Einstellungen, Duelle und geladenen Weltflüge bleiben auf jedem Gerät.
+
+Das ist die private Datenbank von Apples iCloud (CloudKit): Sie zählt zu deinem iCloud-Speicher, und nur du kannst sie lesen, weder andere Spieler noch wir. Meldet sich auf einem Gerät ein anderer Apple Account an, wird der Fortschritt dort auf dem Gerät beiseitegelegt und nicht hochgeladen. Zum Abschalten schalte iCloud für Wingsuit X in den Einstellungen deines Geräts aus. Zum Löschen nutze **Einstellungen → Fortschritt zurücksetzen …** auf dem Startbildschirm des Spiels: Das löscht deinen Fortschritt auf diesem Gerät und auf jedem Gerät mit deinem Apple Account, und deine Weltflüge dazu (deine Einstellungen, Käufe und Duelle bleiben; Game Center behält die Punktzahlen, die schon auf seinen Bestenlisten stehen). Auch die iCloud-Speicherverwaltung deines Geräts (Wingsuit X → Daten löschen) löscht die Kopie in iCloud.
 
 ## Game Center (freiwillig)
 
@@ -142,7 +156,7 @@ Sonst geht nichts hoch: keine eingetippten Namen, keine Nachrichten, keine Gerä
 
 Jeder, der Wingsuit X spielt, kann Weltflüge lesen; dafür braucht es kein Konto. Ein Weltflug bleibt, bis du auf dieser Liste einen besseren fliegst, bis wir ihn auf deinen Wunsch löschen oder bis wir ihn nach Meldungen entfernen.
 
-Um nichts mehr hochzuladen, schalte **Einstellungen → Weltflüge → Meine Weltflüge hochladen** aus. Um hochgeladene Weltflüge löschen zu lassen, schreib uns (unten).
+Um nichts mehr hochzuladen, schalte **Einstellungen → Weltflüge → Meine Weltflüge hochladen** aus. Um hochgeladene Weltflüge zu löschen, nutze **Einstellungen → Fortschritt zurücksetzen …** (oben) oder schreib uns (unten).
 
 **Melden und Ausblenden.** Jeder Weltflug kann gemeldet werden („Anstößiger Name“, „Verdächtiger Flug“); das Spiel meldet einen Weltflug auch selbst, wenn sein Flug nachgespielt nicht seine Punktzahl ergibt. Eine Meldung wird in derselben Datenbank gespeichert, mit dem Weltflug, um den es geht, dem Grund und dem Schlüssel des meldenden Spielers (gebildet wie oben). Ein dreimal gemeldeter Weltflug ist für alle ausgeblendet, bis wir ihn uns angesehen haben. **Diesen Spieler ausblenden** wirkt nur auf deinem Gerät.
 
