@@ -7,7 +7,7 @@ permalink: /privacy/
 
 *[Deutsche Fassung weiter unten.](#de)*
 
-Effective 22 December 2026
+Effective 30 December 2026
 
 Wingsuit X is a wingsuit flying game for iPad, iPhone and Mac. It is made by one person, Rainer Frömming, who is responsible for the processing described here ("we", "us").
 
@@ -100,7 +100,7 @@ Children: Wingsuit X does not ask anyone for personal data. A child who signs in
 Rainer Frömming  
 Germeringer Str. 6 F  
 82152 Planegg, Germany  
-support@froemming.info
+support@wingsuitx.com
 
 ## Changes
 
@@ -110,7 +110,7 @@ When the game starts to process anything new, this page is updated first and its
 
 # Wingsuit X: Datenschutzerklärung {#de}
 
-Stand: 22. Dezember 2026
+Stand: 30. Dezember 2026
 
 Wingsuit X ist ein Wingsuit-Flugspiel für iPad, iPhone und Mac. Es wird von einer Person entwickelt, Rainer Frömming, die für die hier beschriebene Verarbeitung verantwortlich ist („wir“, „uns“).
 
@@ -203,7 +203,7 @@ Kinder: Wingsuit X fragt niemanden nach personenbezogenen Daten. Ein Kind, das b
 Rainer Frömming  
 Germeringer Str. 6 F  
 82152 Planegg, Deutschland  
-support@froemming.info
+support@wingsuitx.com
 
 ## Änderungen
 
